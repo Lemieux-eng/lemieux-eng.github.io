@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>Lily Lemieux - Projects</title>
+        <link rel="stylesheet" href="styles2.css">
+        <script src="scripty.js" defer></script>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div class="grid-container">
+            <div class="header">
+                <div class="mastertilt">
+                    <div id="tilt"><strong>Lily Lemieux</strong></div>
+                    <div id="minitilt"><i>3rd Year Electrical Engineering Student pursuing Minor in Physics</i></div>
+                </div>
+            </div>
+
+            <div class="nav">
+                <a href="index.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="projects.html">Projects</a>
+                <a href="experience.html">Work Experience</a>
+                <a href="volunteer.html">Volunteering</a>
+                <a href="clubs.html">Clubs & Societies</a>
+                <a href="awards.html">Awards & Certificates</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        
+            <div class="tilty">
+                <h2>Projects</h2>
+            </div>
+        
+            <div class="half2">
+            
+                <h2>UVic Formula Racing Team Projects</h2> 
+
+                    <button class="accordion">EV Dashboard LEDs - Summer 2025</button>
+                        <div class="panel">
+                            <p>My first PCB design! This board was designed in Altium and was used on the UVFR EV 2026 as a dashboard with indicator lights for the IMD (Insulation Monitoring Device) and BMS (Battery Management System).</p>
+                            <img src="dashboard.jpg.png" style="border-radius: 8px; width:  30%; display: block; margin-left: auto; margin-right: auto;">
+                            <p style="text-align: center;">3D View of Dashboard PCB</p>
+                            <p></p>
+                        </div>
+            
+                    <button class="accordion">EV Accumulator Cooling Experiments - Summer 2025</button>
+                        <div class="panel">
+                            <p>I conducted a series of airflow and cooling experiments with mock battery segments to gather data for the development of the Temperature Monitoring System (TMS) of the accumulator, which is basically the car's battery. I used thermocouples and their accompanying software, a DC fan, and a power supply to get some data for the first round of experiments.</p>
+                            <p>To make the experiments more dynamic, I implemented fan speed control with Arduino, which gave us some insight into which fans were the most efficient. Additionally, I created a user manual including the code and the breadboard layout so that future members are able to recreate the same setup.</p>
+                            <p>In order to test different fans, we required a specific mount for each. Using SolidWorks and basic measurement skills, I designed fan mounts for a variety of fans, enabling us to examine the data gained from each.</p>
+                            <p></p>
+                            <div class="slideshow-container">
+                                <div class="mySlides fade">
+                                    <div class="numbertext">1 / 3</div>
+                                    <img src="pic6.jpg" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Fan Mounted to Model Cell Housing</div>
+                                </div>
+
+                                <div class="mySlides fade">
+                                    <div class="numbertext">2 / 3</div>
+                                    <img src="pic7.jpg" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Fan Mount I created in SolidWorks</div>
+                                </div>
+
+                                <div class="mySlides fade">
+                                    <div class="numbertext">3 / 3</div>
+                                    <img src="graph.png" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Temperature versus Time Graph TC Data</div>
+                                </div>                    
+                                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                                <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                            </div>
+                            <br>
+                            <div style="text-align: center">
+                                <span class="dot" onclick ="currentSlide(1)"></span>
+                                <span class="dot" onclick ="currentSlide(2)"></span>
+                                <span class="dot" onclick ="currentSlide(3)"></span>
+                            </div>
+                            <p></p>
+                        </div>
+
+                    <button class="accordion">EV Wiring Harness and General Accumulator Assembly - Spring 2026</button>
+                        <div class="panel">
+                            <p>This spring I helped with the assembly of the EV! With my HV Trained certificate I was able to take part in the assembly of the accumulator including the testing of the battery segments to stripping and crimping HV wires!</p>
+                            <p>I worked on the wiring harness for the EV using RapidHarness to arrange connectors and organize wires while also gaining experience measuring lengths based on the chassis design in SolidWorks!</p>
+                            <p>I also assisted with the assembly of the wiring harness, which was a very fun activity shared with the other members of the Electronics Subsystem.</p>
+                            <div class="slideshow-container">
+                                <div class="mySlides2 fade">
+                                    <div class="numbertext">1 / 3</div>
+                                    <img src="uvfrelec.png" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Wiring Harness Squad</div>
+                                </div>
+                                <div class="mySlides2 fade">
+                                    <div class="numbertext">2 / 3</div>
+                                    <img src="buildingcar.jpg" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Half-finished EV26</div>
+                                </div>
+                                <div class="mySlides2 fade">
+                                    <div class="numbertext">3 / 3</div>
+                                    <img src="buildingaccumulator.jpg" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Accumulator During Assembly</div>
+                                </div>                    
+                                <a class="prev" onclick="plusSlides2(-1)">&#10094;</a>
+                                <a class="next" onclick="plusSlides2(1)">&#10095;</a>
+                            </div>
+                            <br>
+                            <div style="text-align: center">
+                                <span class="dot2" onclick ="currentSlide2(1)"></span>
+                                <span class="dot2" onclick ="currentSlide2(2)"></span>
+                                <span class="dot2" onclick ="currentSlide2(3)"></span>
+                            </div>
+                            <p></p>
+                        </div>
+
+                    <button class="accordion">EV Temperature Monitoring System (TMS) PCB Updates - Summer 2026</button>
+                        <div class="panel">
+                            <p>The team ran into difficulty with the TMS at competition, so over the summer we started re-designing the system.</p>
+                            <p>I worked on the Satellite Board which was mainly responsible for dealing with thermistor I/O.</p>
+                            <p>This included analysis of the original system and the fixing of certain parts that were incorrect. The final board shown below adheres to FSAE competition rules and should work better with the new system (we have yet to order the board).</p>
+                            <p>After finishing my edits to the Satellite Board, I did my first formal design review which included going over some features of the Main Board my teammate was working on. The experience of presenting the entire system gave me another chance to go over the circuitry and test my technical communication skills.</p>
+                            <img src="satellite.png" style="border-radius:8px; width:  30%; display: block; margin-left: auto; margin-right: auto;">
+                            <p style="text-align: center;">3D View of TMS Satellite Board</p>
+                            <p></p>
+                        </div>
+            </div>
+
+            <div class="half3">
+                        
+                <h2>UVic Satellite Design Team Projects</h2>
+                    
+                    <button class="accordion">IC-9700 Ground Station PO</button>
+                        <div class="panel">
+                            <p>During my work with the ground station, I helped with the purchase order for components needed to assemble an IC-9700 ground station. This process involved reading datasheets, researching component requirements, and determining what was necessary for the IC-9700 to function within the current focus of the club.</p>
+                        </div>
+            
+                     <button class="accordion">On-Board Computer (OBC) PCB Updates</button>
+                        <div class="panel">
+                            <p>The OBC PCB upgrades involved updating the Altium schematics and accompanying layout for the second revision of this board, and updating a general template for future revisions.</p>
+                        </div>
+            </div>
+
+            <div class="half4">
+            
+                <h2>Course Projects</h2>
+                
+                    <button class="accordion">ECE 299 Alarm Clock Radio</button>
+                        <div class="panel">
+                            <p>In ECE 299, Introduction to Electrical and Computer Engineering Design, my partner and I designed a Madagascar-themed Alarm Clock Radio with the following features:</p>
+                            <p> - A Mort-shaped enclosure designed in SolidWorks and 3D printed in the ECSS Makerspace</p>
+                            <p> - Encoders and a User-Interface for both in-person and virtual controls</p>
+                            <p> - An LCD display showing the system status and a 7-segment display capable of displaying the current time and alarm setting</p>
+                            <p> - A PCB designed in KiCad hosting the system circuitry including a Raspberry Pi Pico W development board</p>
+                            <div class="slideshow-container">
+                                <div class="mySlides3 fade">
+                                    <div class="numbertext">1 / 3</div>
+                                    <img src="mort.jpg" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">The Mort Clock: Final Assembly</div>
+                                </div>
+                                <div class="mySlides3 fade">
+                                    <div class="numbertext">2 / 3</div>
+                                    <img src="pcb.png" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Assembled PCB</div>
+                                </div>
+                                <div class="mySlides3 fade">
+                                    <div class="numbertext">3 / 3</div>
+                                    <img src="mechanical.png" style="border-radius: 8px; width: 100%; ">
+                                    <div class="text">Mechanical Drawings of Enclosure</div>
+                                </div>                    
+                                <a class="prev" onclick="plusSlides3(-1)">&#10094;</a>
+                                <a class="next" onclick="plusSlides3(1)">&#10095;</a>
+                            </div>
+                            <br>
+                            <div style="text-align: center">
+                                <span class="dot3" onclick ="currentSlide3(1)"></span>
+                                <span class="dot3" onclick ="currentSlide3(2)"></span>
+                                <span class="dot3" onclick ="currentSlide3(3)"></span>
+                            </div>
+                            <p></p>
+                        </div>
+            
+                    <button class="accordion">ENGR 121 Building Management System Model</button>
+                        <div class="panel">
+                            <p>In ENGR 121, Design II, my team and I built a model Building Management System to pitch to UVic Facilities as a more sustainable way to manage HVAC and lighting across campus (hypothetical scenario).</p>  
+                            <p>Our system was capable of reading the current ambient temperature, lighting, and occupancy in a given space. Systems remained off until the space was occupied, then the heating, air-conditioning and lighting systems were turned on or off depending on either the natural state of the space or a command from the User-Interface.</p>
+                            <p>Whether a feature was on or off was shown on LEDs.</p>
+                            <p>Our system was complete with a UI which connected to the Raspberry Pi Pico W wifi, making it possible for the user to see the HVAC, lighting, and occupancy status of a space and override the latter in real time.</p>
+                            <p>The block diagram below shows the general layout.</p>
+                            <img src="schematic.png" style="border-radius:8px; width:  40%; display: block; margin-left: auto; margin-right: auto;">
+                                <p style="text-align: center;">Block Diagram of BMS</p>
+                        </div>
+            </div>        
+        </div>
+    </body>
+</html>

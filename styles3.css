@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+h2
+{
+    font-family: "Georgia";   
+}
+p
+{
+    font-family: "Georgia";
+    color: white;
+}
+
+
+a{
+    color: rgb(162, 228, 247);
+    font-family:"Georgia";
+    font-size: 14px;
+}
+
+h3{
+    font-family: "Georgia";
+}
+
+.grid-container {
+  display: grid;
+  grid-template-areas:
+  'header header'
+  'nav nav'
+  'half1 image'
+  'tilty tilty'
+  'half2 image2'
+  'half3 image3'
+  'half4 image4'
+  'tilty2 tilty2';
+  grid-template-columns: 2.5fr 1fr;
+  gap: 10px;
+}
+
+ #tilt
+ {
+     font-size: 40px;
+     font-family: "Georgia";
+     color:  whitesmoke;   
+ }
+
+ .mastertilt{
+    padding: 10px 24px;
+    background-color: rgb(1 116 177 /30%);
+ }
+
+
+ .header {
+    grid-area: header;
+    text-align: center;
+    padding: 10px;
+    background-image: url('pic4.jpg');
+    background-size: cover;
+
+ }
+
+ #minitilt{
+    font-size: 20px;
+    font-family: "Georgia";
+    color: whitesmoke;   
+ }
+
+ .nav {
+    grid-area: nav;
+    background-color: rgb(69, 166, 193);
+    text-align: center;
+    padding: 10px;
+}
+
+.nav a {
+    display: inline-block;
+    padding: 10px 24px;
+    background-color: rgb(1, 116, 177);
+    border-radius: 8px;
+    border: 2px solid rgb(69, 166, 193);
+    
+    color: whitesmoke;
+    text-decoration: none;
+}
+
+.nav a:hover {
+    background-color: rgb(0, 95, 150);
+}
+
+ body{
+    background-color: rgb(162, 228, 247);
+ }
+
+.half1{
+   grid-area: half1;
+   padding: 10px 24px;
+   background-color: rgb(1, 116, 177);
+   color: whitesmoke;
+   border-radius: 8px;
+   width: 100%;
+   position: relative; 
+   top: 0px; 
+   left: 0px;
+    
+}
+
+
+.tilty{
+    grid-area: tilty;
+    text-align: center;
+    color: rgb(1, 116, 177);
+}
+
+.half2{
+    grid-area: half2;
+    padding: 10px 24px;
+    background-color: rgb(1, 116, 177);
+    color: whitesmoke;
+    border-radius: 8px;
+}
+
+.half3{
+    grid-area: half3;
+    padding: 10px 24px;
+    background-color: rgb(1, 116, 177);
+    color: whitesmoke;
+    border-radius: 8px;
+}
+
+.half4{
+    grid-area: half4;
+    padding: 10px 24px;
+    background-color: rgb(1, 116, 177);
+    color: whitesmoke;
+    border-radius: 8px;
+}
+
+.tilty2{
+    grid-area: tilty2;
+    padding: 10px 24px;
+    background-color: rgb(1, 116, 177);
+    border-radius: 8px;
+    text-align: center;
+}
+
+img{
+    width: 60%; 
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.image2{
+    grid-area: image2;
+    margin-top: 40%;
+}
+
+.image3{
+    grid-area: image3;
+    margin-top: 40%;
+}
+
+.image4{
+    grid-area: image4;
+}
+
+p{
+    line-height: 1.5;
+}
